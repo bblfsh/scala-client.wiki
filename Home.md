@@ -1,1 +1,1 @@
-Welcome to the client-scala wiki!
+- [Testing the client with source{d} Engine](https://github.com/bblfsh/client-scala/wiki/Testing-the-client-under-source%7Bd%7D-Engine)
